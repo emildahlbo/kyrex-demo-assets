@@ -1,0 +1,8 @@
+tr-terrace	italian trattoria terrace lunch
+tr-pasta	fresh pasta making hands flour
+tr-table	italian dinner table wine sharing
+tr-lemon	amalfi lemons table
+tr-room	cozy italian restaurant interior daylight
+tr-dish	pasta dish overhead linen
+tr-chef	italian cook kitchen rustic
+tr-wine	wine pouring glass terrace sun
